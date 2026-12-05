@@ -58,3 +58,5 @@ The cat boat alone has nearly two million triangles. My next step is to keep the
 
 The next entry will cover setting up Unity and bringing a model into a scene to check its scale, orientation, and materials. Later entries will cover 3D Gaussian Splatting (3DGS), Quest setup, and on-device testing.
 
+## link
+You can [download the 3D models featured in this devlog from CSDN](https://download.csdn.net/download/qq_22146161/93983117).
